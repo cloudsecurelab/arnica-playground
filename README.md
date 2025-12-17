@@ -1,4 +1,4 @@
-# Security Playground
+# Security Playground (Arnica version)
 
 The security playground is a HTTP web server to simulate security breaches in
 run time.
