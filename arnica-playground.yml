@@ -13,7 +13,7 @@ spec:
   revisionHistoryLimit: 10
   selector:
     matchLabels:
-      app: playground
+      app: arnica-playground
   strategy:
     rollingUpdate:
       maxSurge: 25%
@@ -26,7 +26,7 @@ spec:
         app: arnica-playground
     spec:
       containers:
-      - image: manuelbcd/arnica-playground:1.1
+      - image: manuelbcd/arnica-playground:1.2
         imagePullPolicy: IfNotPresent
         name: arnica-playground
         resources: {}
