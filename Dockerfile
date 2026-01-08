@@ -1,7 +1,7 @@
 #FROM python:3.7-buster
 FROM python:3.8-buster
 
-LABEL org.opencontainers.image.source="https://github.com/manuelbcd/arnica-playground"
+LABEL org.opencontainers.image.source="https://github.com/cloudsecurelab/arnica-playground"
 
 RUN echo Security Playground Demo App
 
